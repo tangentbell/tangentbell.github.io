@@ -13,6 +13,7 @@ module.exports = merge(common, {
   },
   plugins: [
     new HtmlWebpackPlugin({
+      template: './index.html',
       'process.env.BACKEND_URL': JSON.stringify('http://localhost:5066')
     })
   ]
